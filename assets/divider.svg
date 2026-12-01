@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='60' viewBox='0 0 900 60'>
+<rect width='900' height='60' fill='#0a0a0a'/>
+<g transform='translate(450,30)'>
+<circle r='20' fill='none' stroke='#EF4444' stroke-width='2'/>
+<line x1='-20' y1='0' x2='20' y2='0' stroke='#EF4444' stroke-opacity='0.5'/>
+<line x1='0' y1='-20' x2='0' y2='20' stroke='#EF4444' stroke-opacity='0.5'/>
+<circle r='7' fill='none' stroke='#EF4444' stroke-width='2' stroke-dasharray='10 34'>
+<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='2s' repeatCount='indefinite'/></circle>
+</g>
+<line x1='60' y1='30' x2='380' y2='30' stroke='#EF4444' stroke-opacity='0.35' stroke-dasharray='12 10'/>
+<line x1='520' y1='30' x2='840' y2='30' stroke='#EF4444' stroke-opacity='0.35' stroke-dasharray='12 10'/>
+</svg>
