@@ -22,8 +22,13 @@
 
 <h2 align="center">COMING SOON · THE DASHBOARD</h2>
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-<p align="center">🖼️ Dashboard images coming soon.</p>
+<p align="center">
+  <img src="images/dashboard-1-classification.jpg" alt="IMDb ratings by classification" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-2-performance.jpg" alt="IMDb movie performance overview" width="92%" />
+</p>
 
 <img src="https://raw.githubusercontent.com/Asmaa-zaher/imdb-movie-analytics-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
